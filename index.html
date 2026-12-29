@@ -8,6 +8,26 @@
 <meta name="theme-color" content="#1a0710">
 <title>Puzzle Fighter Adventure</title><link rel="icon" href="ui/icon180.png"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="claude:search" content="A phone-friendly roguelite puzzle fighter set at a yokai festival. Drop pairs of coloured gems, fuse them into giant power gems and smash them with crash gems to hit folklore monsters, then draft relics, scrolls and items along a branching map. Full-body anime fighters trade punches, kicks and weapon combos on painted stages, with versus life bars and heavy shader effects. Similar in genre to versus gem-crash puzzlers, Puyo-style chain games and relic roguelikes.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<script data-hostin-sync defer src="/vitrail/saves/game-v1.js"></script>
+<script>
+(function(){
+ try{
+  if(self!==top||!localStorage.getItem('hostin.cloud.v1'))return
+  const flag='hostin-start:'+location.pathname
+  const until=Number(sessionStorage.getItem(flag))
+  sessionStorage.removeItem(flag)
+  if(until>Date.now())return
+  window.__hostinStart=function(){
+   sessionStorage.setItem(flag,String(Date.now()+30000))
+   location.reload()
+  }
+  sessionStorage.setItem(flag,'0')
+  window.__hostinCheck=true
+  window.__hostinTimeout=setTimeout(window.__hostinStart,15000)
+  document.write('<style>body{background:#090c20;color:#e3efff;font:16px system-ui}</style><body><p style="text-align:center;margin:20vh auto">Cloud · Vérification…</p><template id="hostin-wait">')
+ }catch{}
+})()
+</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
 <style>
 :root{color-scheme:dark;--sb:env(safe-area-inset-bottom,0px);--ink:#1b1018;--pa:#ffeecb;--red:#d92c22;--gold:#ffc83d;--fr:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20120%20120%27%20width%3D%27120%27%20height%3D%27120%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27a%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23fff0b8%27/%3E%3Cstop%20offset%3D%27.5%27%20stop-color%3D%27%23e0a63a%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%238a4f16%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x%3D%273%27%20y%3D%273%27%20width%3D%27114%27%20height%3D%27114%27%20rx%3D%2716%27%20fill%3D%27none%27%20stroke%3D%27%230b0308%27%20stroke-width%3D%276%27/%3E%3Crect%20x%3D%274%27%20y%3D%274%27%20width%3D%27112%27%20height%3D%27112%27%20rx%3D%2715%27%20fill%3D%27none%27%20stroke%3D%27url%28%23a%29%27%20stroke-width%3D%274%27/%3E%3Crect%20x%3D%2712%27%20y%3D%2712%27%20width%3D%2796%27%20height%3D%2796%27%20rx%3D%279%27%20fill%3D%27none%27%20stroke%3D%27%23e9c878%27%20stroke-opacity%3D%27.5%27%20stroke-width%3D%271.4%27/%3E%3Cg%20fill%3D%27%23f7d98c%27%20stroke%3D%27%235a2f0c%27%20stroke-width%3D%271%27%3E%3Cpath%20id%3D%27k%27%20d%3D%27M4%2026Q8%2026%2011%2030Q14%2020%2020%2020Q20%2014%2030%2011Q26%208%2026%204H16Q4%204%204%2016Z%27/%3E%3Cpath%20d%3D%27M116%2026Q112%2026%20109%2030Q106%2020%20100%2020Q100%2014%2090%2011Q94%208%2094%204H104Q116%204%20116%2016Z%27/%3E%3Cpath%20d%3D%27M4%2094Q8%2094%2011%2090Q14%20100%2020%20100Q20%20106%2030%20109Q26%20112%2026%20116H16Q4%20116%204%20104Z%27/%3E%3Cpath%20d%3D%27M116%2094Q112%2094%20109%2090Q106%20100%20100%20100Q100%20106%2090%20109Q94%20112%2094%20116H104Q116%20116%20116%20104Z%27/%3E%3C/g%3E%3Cg%20fill%3D%27%23c42a22%27%3E%3Ccircle%20cx%3D%2713%27%20cy%3D%2713%27%20r%3D%273.4%27/%3E%3Ccircle%20cx%3D%27107%27%20cy%3D%2713%27%20r%3D%273.4%27/%3E%3Ccircle%20cx%3D%2713%27%20cy%3D%27107%27%20r%3D%273.4%27/%3E%3Ccircle%20cx%3D%27107%27%20cy%3D%27107%27%20r%3D%273.4%27/%3E%3C/g%3E%3C/svg%3E");--gg:linear-gradient(#fff2bd,#f1bd4c 48%,#c07a20)}
