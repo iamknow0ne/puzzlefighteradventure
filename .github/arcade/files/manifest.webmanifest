@@ -1,0 +1,36 @@
+{
+  "name": "Puzzle Fighter Adventure",
+  "short_name": "Puzzle Fighter",
+  "theme_color": "#1a0710",
+  "background_color": "#1a0710",
+  "display": "fullscreen",
+  "start_url": "./",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "home-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "home-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "home-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/puzzlefighteradventure/",
+  "scope": "./",
+  "description": "Fusionne les gemmes de même couleur, puis brise-les pour déclencher des combos en duel.",
+  "lang": "fr",
+  "categories": [
+    "games"
+  ]
+}
